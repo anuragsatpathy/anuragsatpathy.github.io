@@ -42,6 +42,12 @@ classes: wide publications-vishesh
   <h2>2026</h2>
   <ol class="vish-pub-list">
     <li class="vish-pub" data-category="journal">
+      <div class="vish-pub__title"><a href="https://doi.org/10.1109/LNET.2025.3603863">RUSH: Rule-Based Scheduling for Low-Latency Serverless Computing</a></div>
+      <div class="vish-pub__authors">Priyanka Ashok Birajdar, Kush Anchalia, <b>Anurag Satpathy</b>, and Sourav Kanti Addya</div>
+      <div class="vish-pub__venue">in <b>IEEE Networking Letters</b>, vol. 8, pp. 1–4, 2026 (early access 2025).</div>
+      <div class="vish-pub__kind">Journal</div>
+    </li>
+    <li class="vish-pub" data-category="journal">
       <div class="vish-pub__title"><a href="https://doi.org/10.1016/j.sysarc.2026.103967">MARViC: Multi-attribute Driven Resource Allocation for Virtual Network Embedding in Cloud Networks</a></div>
       <div class="vish-pub__authors">T. G. Keerthan Kumar, <b>Anurag Satpathy</b>, and Sourav Kanti Addya</div>
       <div class="vish-pub__venue">in <b>Journal of Systems Architecture</b>, article 103967, 2026.</div>
@@ -72,9 +78,9 @@ classes: wide publications-vishesh
       <div class="vish-pub__kind">Journal</div>
     </li>
     <li class="vish-pub" data-category="conference">
-      <div class="vish-pub__title">TrOOPER: Transport of Organs and Personnel in Emergency Response using Urban Air Mobility</div>
+      <div class="vish-pub__title"><a href="https://mass-conf.github.io/2026/technicalsessions.html">TrOOPER: Transport of Organs and Personnel in Emergency Response using Urban Air Mobility</a></div>
       <div class="vish-pub__authors">Debjyoti Sengupta, <b>Anurag Satpathy</b>, Arindam Khanda, and Sajal K. Das</div>
-      <div class="vish-pub__venue">accepted at <b>IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS 2026)</b>, Hong Kong SAR, China, Oct. 2026.</div>
+      <div class="vish-pub__venue">listed in the technical program of the <b>IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS 2026)</b>, Hong Kong SAR, China, Oct. 2026.</div>
       <div class="vish-pub__kind">Conference</div>
     </li>
     <li class="vish-pub" data-category="conference">
@@ -106,12 +112,6 @@ classes: wide publications-vishesh
       <div class="vish-pub__authors">Arindam Khanda<sup>*</sup>, <b>Anurag Satpathy</b><sup>*</sup>, Amit Jha, and Sajal K. Das</div>
       <div class="vish-pub__venue">in <b>Proceedings of the 2025 IEEE 50th Conference on Local Computer Networks (LCN)</b>, pp. 1–9, 2025. <br/> <sup>*</sup>These authors contributed equally.</div>
       <div class="vish-pub__kind">Conference</div>
-    </li>
-    <li class="vish-pub" data-category="journal">
-      <div class="vish-pub__title"><a href="https://doi.org/10.1109/LNET.2025.3603863">RUSH: Rule-Based Scheduling for Low-Latency Serverless Computing</a></div>
-      <div class="vish-pub__authors">Priyanka Ashok Birajdar, Kush Anchalia, <b>Anurag Satpathy</b>, and Sourav Kanti Addya</div>
-      <div class="vish-pub__venue"><b>IEEE Networking Letters</b>, 2025.</div>
-      <div class="vish-pub__kind">Journal</div>
     </li>
     <li class="vish-pub" data-category="journal">
       <div class="vish-pub__title"><a href="https://doi.org/10.1016/j.jpdc.2025.105171">SEDViN: Secure Embedding for Dynamic Virtual Network Requests Using a Multi-Attribute Matching Game</a></div>
@@ -294,9 +294,9 @@ classes: wide publications-vishesh
   <h2>2021</h2>
   <ol class="vish-pub-list">
     <li class="vish-pub" data-category="poster">
-      <div class="vish-pub__title"><a href="https://doi.org/10.1016/j.compeleceng.2017.12.032">MatchCloud:Service Matching for Multi Cloud Marketplace</a></div>
+      <div class="vish-pub__title"><a href="https://dblp.org/rec/conf/comsnets/ChakmaKMSA21">MatchCloud: Service Matching for Multi Cloud Marketplace</a></div>
       <div class="vish-pub__authors">Arpana Chakma, Shubham Kumar, Pradeep Kumar Mahato, <b>Anurag Satpathy</b>, and Sourav Kanti Addya</div>
-      <div class="vish-pub__venue">, in " 14th <b>International Conference on Communication Systems & Networks (COMSNETS)</b>, Bengaluru, India, 2021, pp. 127-130, (<b>Core Rank: National India</b>) (<b>Best Poster Award</b>).</div>
+      <div class="vish-pub__venue">in the 13th <b>International Conference on Communication Systems &amp; Networks (COMSNETS)</b>, Bengaluru, India, 2021, pp. 127–130, (<b>Core Rank: National India</b>), (<a href="https://archive.comsnets.org/archive/2021/awards.html"><b>Best Poster Award</b></a>).</div>
       <div class="vish-pub__kind">Poster / Demo</div>
     </li>
     <li class="vish-pub" data-category="journal">
