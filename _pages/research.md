@@ -42,7 +42,7 @@ classes: wide research-modern
       <span class="academic-label">02</span>
       <h3>EV Charging &amp; Intelligent Mobility</h3>
       <p>Fair charging access, routing-and-charging coordination, and behavior-aware resource allocation for public mobility, fleets, and delivery systems.</p>
-      <p class="research-work"><strong>Representative work:</strong> SMART-CHARGE, SMEVCA, CARGO, SPICE</p>
+      <p class="research-work"><strong>Representative work:</strong> SMART-CHARGE, SMEVCA, CARGO, SPICE, FLARES</p>
     </article>
 
     <article class="academic-card">
@@ -55,8 +55,8 @@ classes: wide research-modern
     <article class="academic-card">
       <span class="academic-label">04</span>
       <h3>Edge, IoT &amp; Distributed Systems</h3>
-      <p>Mobility-aware offloading, serverless scheduling, cloud-edge coordination, and resource sharing across vehicles, IoT devices, and edge servers.</p>
-      <p class="research-work"><strong>Representative work:</strong> MIME, MOVE, Fair-Match, LEASE</p>
+      <p>Mobility-aware offloading, serverless scheduling, cloud-edge coordination, and resource sharing across vehicles, IoT devices, edge servers, and agricultural sensing systems.</p>
+      <p class="research-work"><strong>Representative work:</strong> MIME, MOVE, Fair-Match, LEASE, SPASTO, TrapScout</p>
     </article>
   </div>
 </section>
@@ -79,6 +79,21 @@ classes: wide research-modern
       <a href="/funding/">Funding &amp; translation →</a>
     </article>
     <article>
+      <div><span>Smart Agriculture · 2026</span><h3>TrapScout</h3></div>
+      <p>Field-tested IoT sensing and UAV-assisted data collection for insect pest monitoring in agriculture, combining low-power telemetry and aerial collection.</p>
+      <a href="/code/#trapscout">Project overview →</a>
+    </article>
+    <article>
+      <div><span>Energy-aware Mobility</span><h3>FLARES / POSCA</h3></div>
+      <p>Solar-aware route planning and flight-time optimization for urban air mobility, connecting energy-efficient flight to in-flight solar harvesting. A provisional patent application has been filed.</p>
+      <a href="/news-media/#technology-transfer">Technology transfer →</a>
+    </article>
+    <article>
+      <div><span>ICDCN 2027</span><h3>W-TTC</h3></div>
+      <p>Capacity-aware top trading cycles under weak preferences for shared CPS resource reassignment.</p>
+      <a href="https://doi.org/10.1145/3861277.3861306">Paper →</a>
+    </article>
+    <article>
       <div><span>EV Infrastructure</span><h3>SPICE</h3></div>
       <p>Behavior-aware charging assignment under congestion, uncertainty, strategic user behavior, and mobility-dependent delays.</p>
       <a href="/code/">More projects →</a>
@@ -96,5 +111,5 @@ classes: wide research-modern
   </div>
 </section>
 
-<p class="academic-cta">See the full <a href="/publications/">publication list</a>, <a href="/code/">research projects</a>, and <a href="/funding/">funding portfolio</a>.</p>
+<p class="academic-cta">See the full <a href="/publications/">publication list</a>, <a href="/code/">research projects</a>, <a href="/code/#artifacts">research artifacts</a>, and <a href="/funding/">funding portfolio</a>.</p>
 </div>
