@@ -41,7 +41,8 @@ classes: wide funding-modern
     <h3>I-HAUL</h3>
     <p class="funding-title">I-Corps: Translation Potential of Intelligent Aerial Logistics for Time-Critical Organ Transportation</p>
     <p class="funding-meta"><strong>Co-PI &amp; Technical Lead</strong> · Sept. 2026–Aug. 2027 · NSF Award 2632124</p>
-    <p>National customer discovery, market validation, and technology-readiness planning for autonomous organ-transport logistics, with emphasis on transplant workflows, UAV coordination, regulatory constraints, and translation pathways.</p>
+    <p>National customer discovery, market validation, and technology-readiness planning for organ-transport logistics, with emphasis on transplant workflows, UAV coordination, regulatory constraints, and translation pathways.</p>
+    <p><strong>Fall 2026 cohort:</strong> Oct.–Nov. 2026, NSF Great Lakes I-Corps Hub. More than 75 stakeholder interviews had been completed by mid-November, including transplant and organ procurement organizations, aviation stakeholders, and logistics providers. Customer discovery helped refine priorities around time-sensitive routing, shipment-condition monitoring, chain of custody, and regulatory readiness.</p>
     <p class="funding-link"><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2632124">View NSF award →</a></p>
   </article>
 </section>
