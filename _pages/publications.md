@@ -23,6 +23,12 @@ classes: wide publications-vishesh
 <section class="vish-year" id="year-2027">
   <h2>2027</h2>
   <ol class="vish-pub-list">
+    <li class="vish-pub" data-category="journal">
+      <div class="vish-pub__title"><a href="https://doi.org/10.1109/TMC.2026.3768595">SPASTO: Student Project Allocation-based Stable Task Offloading in IoT-Fog Interconnection Network</a></div>
+      <div class="vish-pub__authors">Chittaranjan Swain, Manmath Narayan Sahoo, <b>Anurag Satpathy</b>, and Sambit Bakshi</div>
+      <div class="vish-pub__venue">Accepted for publication in <b>IEEE Transactions on Mobile Computing</b>, forthcoming (accepted Dec. 2026).</div>
+      <div class="vish-pub__kind">Journal</div>
+    </li>
     <li class="vish-pub" data-category="conference">
       <div class="vish-pub__title"><a href="https://doi.org/10.1145/3861277.3861306">W-TTC: Capacity-Aware Top Trading Cycles under Weak Preferences for Shared CPS Reassignment</a></div>
       <div class="vish-pub__authors"><b>Anurag Satpathy</b>, Arindam Khanda, Chittaranjan Swain, and Sajal K. Das</div>
