@@ -8,7 +8,7 @@ classes: wide publications-vishesh
 
 <section class="vish-pubs-header">
   <h1>Publications</h1>
-  <p>Peer-reviewed journal articles, conference papers, book chapters, and posters, listed from newest to oldest by year.</p>
+  <p>Peer-reviewed journal articles, conference papers, book chapters, and posters, listed from newest to oldest by year. <a href="https://scholar.google.com/citations?user=tqQX_g4AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.</p>
   <nav class="vish-pub-tabs" aria-label="Publication type">
     <button type="button" class="vish-pub-tab is-active" data-filter="all" aria-pressed="true">All</button>
     <button type="button" class="vish-pub-tab" data-filter="journal" aria-pressed="false">Journals</button>
@@ -16,10 +16,22 @@ classes: wide publications-vishesh
     <button type="button" class="vish-pub-tab" data-filter="book" aria-pressed="false">Book Chapters</button>
     <button type="button" class="vish-pub-tab" data-filter="poster" aria-pressed="false">Posters &amp; Demos</button>
   </nav>
-  <div class="vish-year-links" aria-label="Jump to year"><a href="#year-2026" data-year="2026">2026</a><a href="#year-2025" data-year="2025">2025</a><a href="#year-2024" data-year="2024">2024</a><a href="#year-2023" data-year="2023">2023</a><a href="#year-2022" data-year="2022">2022</a><a href="#year-2021" data-year="2021">2021</a><a href="#year-2020" data-year="2020">2020</a><a href="#year-2019" data-year="2019">2019</a><a href="#year-2018" data-year="2018">2018</a><a href="#year-2017" data-year="2017">2017</a></div>
+  <div class="vish-year-links" aria-label="Jump to year"><a href="#year-2027" data-year="2027">2027</a><a href="#year-2026" data-year="2026">2026</a><a href="#year-2025" data-year="2025">2025</a><a href="#year-2024" data-year="2024">2024</a><a href="#year-2023" data-year="2023">2023</a><a href="#year-2022" data-year="2022">2022</a><a href="#year-2021" data-year="2021">2021</a><a href="#year-2020" data-year="2020">2020</a><a href="#year-2019" data-year="2019">2019</a><a href="#year-2018" data-year="2018">2018</a><a href="#year-2017" data-year="2017">2017</a></div>
 </section>
 
 <div class="vish-pubs-body">
+<section class="vish-year" id="year-2027">
+  <h2>2027</h2>
+  <ol class="vish-pub-list">
+    <li class="vish-pub" data-category="conference">
+      <div class="vish-pub__title"><a href="https://cs3-lab.github.io/icdcn/program/accepted-paper.html">W-TTC: Capacity-Aware Top Trading Cycles under Weak Preferences for Shared CPS Reassignment</a></div>
+      <div class="vish-pub__authors"><b>Anurag Satpathy</b>, Arindam Khanda, Chittaranjan Swain, and Sajal K. Das</div>
+      <div class="vish-pub__venue">Accepted at the <b>28th International Conference on Distributed Computing and Networking (ICDCN 2027)</b>, Networking Track, NITK Surathkal, India, Jan. 4–7, 2027.</div>
+      <div class="vish-pub__kind">Conference</div>
+    </li>
+  </ol>
+</section>
+
 <section class="vish-year" id="year-2026">
   <h2>2026</h2>
   <ol class="vish-pub-list">
