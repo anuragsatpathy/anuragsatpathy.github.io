@@ -34,6 +34,29 @@ classes: wide homepage-modern
   <div><strong>HSCC / ICCPS 2026</strong><span>Featured recent work</span></div>
 </section>
 
+<section class="home-section" id="recent-highlights">
+  <div class="home-section__heading">
+    <h2>Recent Highlights</h2>
+  </div>
+  <div class="home-card-grid home-card-grid--three">
+    <article class="home-card">
+      <h3>Publications</h3>
+      <p><strong>Dec. 2026</strong> · <a href="/publications/#year-2027">SPASTO</a> accepted in IEEE Transactions on Mobile Computing.</p>
+      <p><strong>ICDCN 2027</strong> · <a href="https://doi.org/10.1145/3861277.3861306">W-TTC</a> conference paper with DOI assigned.</p>
+    </article>
+    <article class="home-card">
+      <h3>Innovation &amp; Funding</h3>
+      <p><strong>2026</strong> · <a href="/news-media/#technology-transfer">Solar-aware flight planning</a> provisional patent application filed.</p>
+      <p><strong>2026</strong> · <a href="/funding/#funded">$50,000 NSF National I-Corps award</a> as Co-PI and Technical Lead.</p>
+    </article>
+    <article class="home-card">
+      <h3>Academic Leadership</h3>
+      <p><strong>2027</strong> · <a href="/service/">ICDCN Publication Co-Chair; ASCENT and PerRobotics Organizing Co-Chair.</a></p>
+      <p><a href="/cv/#honors">Honors &amp; Awards →</a></p>
+    </article>
+  </div>
+</section>
+
 <section class="home-section">
   <div class="home-section__heading">
     <p class="home-kicker">Research themes</p>
