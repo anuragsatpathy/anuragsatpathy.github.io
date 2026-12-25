@@ -45,7 +45,7 @@ classes: wide news-media-modern
   </article>
 </section>
 
-<section class="academic-section news-media-tech-section">
+<section class="academic-section news-media-tech-section" id="technology-transfer">
   <div class="academic-section__heading">
     <p class="academic-kicker">Innovation &amp; Technology Transfer</p>
     <h2>From research to translation</h2>
@@ -60,6 +60,7 @@ classes: wide news-media-modern
       <div class="news-media-tech-meta">
         <span><strong>Inventors</strong> Anurag Satpathy, Debjyoti Sengupta, Sajal K. Das</span>
         <span><strong>Status</strong> Provisional patent application filed</span>
+        <span><strong>Case Number</strong> 26MST048</span>
       </div>
       <a class="news-media-button news-media-button--light" href="https://ecodevo.mst.edu/technology-licensing/licensing/solar-awareflightplanningandenergyharvesting/" target="_blank" rel="noopener">View technology profile <span>↗</span></a>
     </div>
