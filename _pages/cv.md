@@ -30,10 +30,20 @@ classes: wide cv-modern
   </div>
 </section>
 
+<section class="academic-section" id="honors">
+  <div class="academic-section__heading"><h2>Honors &amp; Awards</h2></div>
+  <div class="cv-lines">
+    <p><strong>2025 · Best Paper Nomination</strong> — ICDCN, <a href="https://cse.iith.ac.in/icdcn-2025/schedule.html">SMEVCA</a></p>
+    <p><strong>2024 · Best Paper Award</strong> — COMSNETS MINDS Workshop, <a href="https://doi.org/10.1109/COMSNETS59351.2024.10427455">LBA</a></p>
+    <p><strong>2021 · Best Poster Award</strong> — COMSNETS, <a href="https://archive.comsnets.org/archive/2021/awards.html">MatchCloud</a></p>
+    <p><strong>2020 · YESC Student Paper Participation Award</strong> — IEEE CLOUD, <a href="https://ieeexplore.ieee.org/document/9284253">VMatch</a></p>
+  </div>
+</section>
+
 <section class="academic-section">
   <div class="academic-section__heading"><p class="academic-kicker">Highlights</p><h2>Selected profile links</h2></div>
   <div class="cv-link-grid">
-    <a href="/research/">Research</a><a href="/publications/">Publications</a><a href="/funding/">Funding</a><a href="/teaching/">Teaching &amp; Mentoring</a><a href="/service/">Service</a><a href="/education/">Education &amp; Experience</a>
+    <a href="/research/">Research</a><a href="/publications/">Publications</a><a href="/funding/">Funding</a><a href="/teaching/">Teaching &amp; Mentoring</a><a href="/service/">Service</a><a href="/education/">Education &amp; Experience</a><a href="/news-media/">News &amp; Media</a><a href="/code/">Research Projects &amp; Artifacts</a><a href="https://scholar.google.com/citations?user=tqQX_g4AAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0002-7201-3463">ORCID</a>
   </div>
 </section>
 </div>
