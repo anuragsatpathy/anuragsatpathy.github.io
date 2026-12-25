@@ -24,9 +24,9 @@ classes: wide publications-vishesh
   <h2>2027</h2>
   <ol class="vish-pub-list">
     <li class="vish-pub" data-category="conference">
-      <div class="vish-pub__title"><a href="https://cs3-lab.github.io/icdcn/program/accepted-paper.html">W-TTC: Capacity-Aware Top Trading Cycles under Weak Preferences for Shared CPS Reassignment</a></div>
+      <div class="vish-pub__title"><a href="https://doi.org/10.1145/3861277.3861306">W-TTC: Capacity-Aware Top Trading Cycles under Weak Preferences for Shared CPS Reassignment</a></div>
       <div class="vish-pub__authors"><b>Anurag Satpathy</b>, Arindam Khanda, Chittaranjan Swain, and Sajal K. Das</div>
-      <div class="vish-pub__venue">Accepted at the <b>28th International Conference on Distributed Computing and Networking (ICDCN 2027)</b>, Networking Track, NITK Surathkal, India, Jan. 4–7, 2027.</div>
+      <div class="vish-pub__venue">in <b>Proceedings of the 28th International Conference on Distributed Computing and Networking (ICDCN 2027)</b>, pp. 241–250, 2027.</div>
       <div class="vish-pub__kind">Conference</div>
     </li>
   </ol>
